@@ -1,0 +1,19 @@
+{
+  "name": "dev-zcode-plugins-projects",
+  "plugins": [
+    {
+      "name": "dnspy-mcp",
+      "source": "./dnspy-mcp",
+      "version": "0.1.0",
+      "description": "Headless dnSpy for ZCode: decompile, browse, analyze and edit .NET assemblies (C#, IL, VB) through the bundled dnSpy.Mcp MCP server and CLI.",
+      "displayName": "dnSpy MCP",
+      "displayName_i18n": {
+        "zh-CN": "dnSpy 反编译/编辑"
+      },
+      "description_i18n": {
+        "zh-CN": "无头 dnSpy：通过内置的 dnSpy.Mcp MCP 服务器与命令行，反编译、浏览、分析和编辑 .NET 程序集（C#、IL、VB）。"
+      },
+      "category": "developer-tools"
+    }
+  ]
+}

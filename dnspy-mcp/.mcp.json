@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "dnspy": {
+      "type": "stdio",
+      "command": "${ZCODE_PLUGIN_ROOT}/bin/dnSpy.Mcp.exe",
+      "args": ["mcp"],
+      "cwd": "${ZCODE_PROJECT_DIR}",
+      "env": {
+        "DNSPY_MCP_READ_ONLY": "${user_config.read_only}",
+        "DNSPY_MCP_LANG": "${user_config.lang}",
+        "DNSPY_MCP_MAX_CHARS": "${user_config.max_chars}",
+        "DNSPY_MCP_OUT_DIR": "${user_config.out_dir}",
+        "DNSPY_MCP_LOG": "${user_config.log}"
+      },
+      "timeoutMs": 60000
+    }
+  }
+}
