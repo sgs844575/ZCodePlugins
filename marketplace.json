@@ -14,6 +14,20 @@
         "zh-CN": "无头 dnSpy：通过内置的 dnSpy.Mcp MCP 服务器与命令行，反编译、浏览、分析和编辑 .NET 程序集（C#、IL、VB）。"
       },
       "category": "developer-tools"
+    },
+    {
+      "name": "studio-mcp",
+      "source": "./studio-mcp",
+      "version": "0.1.0",
+      "description": "Headless Studio (AssetStudio fork) for ZCode: load Unity game files with 39 game presets, then browse, read and export their assets (textures, sprites, FBX models, audio, shaders, text, MonoBehaviour) through the bundled AssetStudio.CLI MCP server.",
+      "displayName": "Studio MCP",
+      "displayName_i18n": {
+        "zh-CN": "Studio 资源导出"
+      },
+      "description_i18n": {
+        "zh-CN": "无头 Studio（AssetStudio 分支）：用 39 个游戏预设加载 Unity 游戏文件，通过内置的 AssetStudio.CLI MCP 服务器浏览、读取和导出资源（贴图、Sprite、FBX 模型、音频、Shader、文本、MonoBehaviour）。"
+      },
+      "category": "developer-tools"
     }
   ]
 }

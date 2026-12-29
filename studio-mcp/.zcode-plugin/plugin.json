@@ -1,0 +1,44 @@
+{
+  "name": "studio-mcp",
+  "version": "0.1.0",
+  "description": "Headless Studio (AssetStudio fork) for ZCode: load Unity game files with 39 game presets, then browse, read and export their assets (textures, sprites, FBX models, audio, shaders, text, MonoBehaviour) through the bundled AssetStudio.CLI MCP server.",
+  "description_i18n": {
+    "en": "Headless Studio (AssetStudio fork) for ZCode: load Unity game files with 39 game presets, then browse, read and export their assets (textures, sprites, FBX models, audio, shaders, text, MonoBehaviour) through the bundled AssetStudio.CLI MCP server.",
+    "zh-CN": "无头 Studio（AssetStudio 分支）：用 39 个游戏预设加载 Unity 游戏文件，通过内置的 AssetStudio.CLI MCP 服务器浏览、读取和导出资源（贴图、Sprite、FBX 模型、音频、Shader、文本、MonoBehaviour）。"
+  },
+  "author": {
+    "name": "RazTools/Studio and Perfare/AssetStudio contributors"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/sgs844575/Studio",
+  "keywords": [
+    "unity",
+    "assetstudio",
+    "assets",
+    "bundle",
+    "textures",
+    "fbx",
+    "unpack",
+    "reverse-engineering"
+  ],
+  "skills": "skills",
+  "commands": "commands",
+  "mcpServers": "./.mcp.json",
+  "userConfig": {
+    "out_dir": {
+      "type": "string",
+      "default": "",
+      "description": "Directory that relative output_dir paths of export_assets are resolved against. Empty = the project directory."
+    },
+    "no_export": {
+      "type": "string",
+      "default": "",
+      "description": "Set to 1 or true to remove export_assets, so the server only reads assets and never writes files. Empty = exporting enabled."
+    },
+    "log": {
+      "type": "string",
+      "default": "",
+      "description": "Optional file the server writes diagnostics to. Empty = stderr only."
+    }
+  }
+}

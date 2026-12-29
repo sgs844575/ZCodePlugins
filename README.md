@@ -32,6 +32,7 @@ ZCodePluginsProjects/
 | 插件 | 说明 | 组件 |
 | --- | --- | --- |
 | [dnspy-mcp](dnspy-mcp/) | 无头 dnSpy：反编译、浏览、分析和编辑 .NET 程序集（C#、IL、VB）。内置 `dnSpy.Mcp.exe`（net48，无需额外运行时） | MCP 服务器 `dnspy`（29 个工具）、技能 `dnspy`、命令 `/dnspy-decompile`、`/dnspy-analyze`、`/dnspy-patch` |
+| [studio-mcp](studio-mcp/) | 无头 Studio（AssetStudio 分支）：加载 Unity 游戏文件，浏览、读取和导出资源。内置 `AssetStudio.CLI.exe`（需要 .NET 11 运行时） | MCP 服务器 `studio`（6 个工具）、技能 `studio`、命令 `/studio-export`、`/studio-inspect` |
 
 ## 添加插件
 

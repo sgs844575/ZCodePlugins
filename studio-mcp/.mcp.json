@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "studio": {
+      "type": "stdio",
+      "command": "${ZCODE_PLUGIN_ROOT}/bin/AssetStudio.CLI.exe",
+      "args": ["mcp"],
+      "cwd": "${ZCODE_PROJECT_DIR}",
+      "env": {
+        "STUDIO_MCP_NO_EXPORT": "${user_config.no_export}",
+        "STUDIO_MCP_OUT_DIR": "${user_config.out_dir}",
+        "STUDIO_MCP_LOG": "${user_config.log}"
+      },
+      "timeoutMs": 600000
+    }
+  }
+}
